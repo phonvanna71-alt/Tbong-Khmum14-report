@@ -1,0 +1,590 @@
+﻿
+                <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+                <head>
+                <meta charset='utf-8'>
+                <style>
+                    @page {
+                        size: A4;
+                        margin: 2cm 2cm 2cm 2cm;
+                    }
+                    body { 
+                        font-family: 'Khmer OS Battambang', 'Kantumruy Pro', 'Arial', sans-serif; 
+                        line-height: 1.6; 
+                        color: #1e293b;
+                    }
+                    .khmer-moul {
+                        font-family: 'Khmer OS Muol Light', sans-serif;
+                    }
+                    h3 { 
+                        font-family: 'Khmer OS Muol Light', sans-serif; 
+                        color: #0f766e; 
+                        font-size: 15pt; 
+                        margin-top: 15pt;
+                        margin-bottom: 5pt;
+                    }
+                    h4 { 
+                        font-family: 'Khmer OS Battambang', sans-serif; 
+                        color: #0f766e; 
+                        font-size: 11pt; 
+                        margin-top: 10pt; 
+                        font-weight: bold; 
+                    }
+                    p { 
+                        font-size: 10.5pt; 
+                        margin-bottom: 6pt; 
+                        text-align: justify; 
+                        text-indent: 1cm;
+                    }
+                    table { 
+                        border-collapse: collapse; 
+                        width: 100%; 
+                        margin: 15px 0; 
+                    }
+                    th, td { 
+                        border: 1px solid #94a3b8; 
+                        padding: 8px; 
+                        text-align: left; 
+                        font-size: 10pt; 
+                    }
+                    th { 
+                        background-color: #f0fdfa; 
+                        color: #0f766e; 
+                        font-weight: bold; 
+                    }
+                    .text-right { 
+                        text-align: right; 
+                    }
+                    .italic { 
+                        font-style: italic; 
+                        color: #475569; 
+                    }
+                    .bg-amber-50 { 
+                        background-color: #fffbeb; 
+                        border-left: 4px solid #f59e0b; 
+                        padding: 12px; 
+                        margin: 15px 0; 
+                    }
+                    .word-header { 
+                        text-align: center; 
+                        margin-bottom: 25px; 
+                    }
+                    .page-break {
+                        page-break-before: always;
+                        break-before: page;
+                    }
+                </style>
+                </head>
+                <body>
+            
+                        <div class="" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ខេត្តត្បូងឃ្មុំ (សរុបរួម)</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ផ្អែកលើស្ថិតិរួម ទូទាំងខេត្តត្បូងឃ្មុំមានចំនួនប្រជាជនសរុប ៨៧០,០៨៧ នាក់ ស្មើនឹង ២០៦,២៥៥ គ្រួសារ។ ក្នុងនោះស្ត្រីជាមេគ្រួសារមានចំនួន ៣០,២០៨ គ្រួសារ (ត្រូវជា ១៤.៦% នៃគ្រួសារសរុប)។ នេះជាសូចនាករសង្គមដ៏សំខាន់ ដែលបង្ហាញពីតម្រូវការចាំបាច់ក្នុងការពង្រឹងប្រព័ន្ធគាំពារសង្គម និងការផ្តល់ឱកាសសេដ្ឋកិច្ចស្មើគ្នាដល់ស្ត្រី។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ខេត្តត្បូងឃ្មុំ (សរុបរួម)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">206,255</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">100%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">870,087</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">100%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">30,208</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">100%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">74</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">100%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">យុទ្ធសាស្ត្រអាទិភាពសម្រាប់ខេត្តទាំងមូល គឺការជំរុញការតភ្ជាប់ប្រព័ន្ធផ្លូវថ្នល់ ធារាសាស្ត្រ និងសេវាថែទាំសុខភាពបឋម។ ខេត្តមានមណ្ឌលសុខភាពចំនួន ៧៤ កន្លែង ដែលត្រូវធ្វើទំនើបកម្មឱ្យឆ្លើយតបនឹងតម្រូវការរបស់ប្រជាជននៅគ្រប់ក្រុង-ស្រុកទាំងអស់។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«ទិសដៅរបស់រដ្ឋបាលខេត្តត្បូងឃ្មុំ គឺការបន្តពង្រឹងសមាហរណកម្មសេដ្ឋកិច្ចមូលដ្ឋាន តាមរយៈការតភ្ជាប់ហេដ្ឋារចនាសម្ព័ន្ធអប់រំ និងសុខាភិបាលឱ្យឆ្លើយតបទៅនឹងការកើនឡើងនៃចំនួនប្រជាសាស្ត្រ និងការកាត់បន្ថយភាពក្រីក្រ។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— ឯកឧត្តមបណ្ឌិតអភិបាល នៃគណៈអភិបាលខេត្តត្បូងឃ្មុំ</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    
+                        <div class="page-break" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ស្រុកត្បូងឃ្មុំ</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ស្រុកត្បូងឃ្មុំមានចំនួនគ្រួសារសរុបប្រមាណ ៤៩,១៨៩ គ្រួសារ ជាមួយប្រជាជនសរុប ២០៥,២៧២ នាក់។ ក្នុងនោះស្រីមានចំនួន ១០៤,៥៨៣ នាក់ (ស្មើនឹង ៥០.៩៥%)។ តាមរយៈទិន្នន័យនេះបង្ហាញថា ផលធៀបភេទមានតុល្យភាពល្អ។ ទោះជាយ៉ាងណា ស្រុកត្រូវយកចិត្តទុកដាក់ខ្ពស់លើបញ្ហាយេនឌ័រ ដោយសារគ្រួសារដែលមានស្ត្រីជាមេគ្រួសារមានចំនួនច្រើន ដែលទាមទារឲ្យមានគោលនយោបាយគាំពារសង្គមសមស្រប។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ស្រុកត្បូងឃ្មុំ</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">49,189</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">23.85%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">205,272</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">23.59%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">7,124</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">23.58%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">17</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">22.97%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ដោយផ្អែកលើការវិភាគខាងលើ គណៈកម្មាធិការអភិវឌ្ឍន៍ស្រុកបានកំណត់យកយុទ្ធសាស្ត្រអាទិភាពចំនួន ៣៖ ១) ពង្រឹងសមត្ថភាពប្រព័ន្ធសុខាភិបាលមូលដ្ឋាន តាមរយៈការពង្រីកលទ្ធភាពទទួលបានសេវានៅតាមមណ្ឌលសុខភាពទាំង ១៧ កន្លែង។ ២) ការបង្កើតឱកាសសេដ្ឋកិច្ចសម្រាប់ស្ត្រីជាមេគ្រួសារតាមរយៈវគ្គបណ្តុះបណ្តាលវិជ្ជាជីវៈខ្នាតតូច។ ៣) ការស្តារ និងកែលម្អប្រព័ន្ធផ្លូវលំជនបទ ដើម្បីសម្រួលដល់ការដឹកជញ្ជូនកសិផល។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«ការរៀបចំផែនការអភិវឌ្ឍន៍រយៈពេលប្រាំឆ្នាំ (២០២៤-២០២៨) សម្រាប់ឃុំ-សង្កាត់ ក្នុងស្រុកត្បូងឃ្មុំ ត្រូវបានរៀបចំឡើងយ៉ាងហ្មត់ចត់ ដោយផ្អែកលើការវិភាគទិន្នន័យជាក់ស្តែងតាមវិស័យសំខាន់ៗ រួមមាន ប្រជាសាស្ត្រ សេដ្ឋកិច្ច សុខាភិបាល អប់រំ និងហេដ្ឋារចនាសម្ព័ន្ធរូបវន្ត។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— លោក ស៊្រុន ឡេង, ប្រធានការិយាល័យផែនការ និងគាំទ្រឃុំ-សង្កាត់</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    
+                        <div class="page-break" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ស្រុកមេមត់</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ស្រុកមេមត់មានគ្រួសារសរុប ៣៨,៦២៣ និងមានប្រជាជនសរុប ១៦២,០៨៣ នាក់។ ស្រុកនេះសម្បូរទៅដោយធនធានដីធ្លីមានជីជាតិសម្រាប់ការដាំដុះដំណាំឧស្សាហកម្ម។ ទិន្នន័យនៃការរៀបចំបង្ហាញថា ប្រជាជនភាគច្រើនប្រកបរបរកសិកម្ម ហើយស្រុកមានមណ្ឌលសុខភាពចំនួន ១៥ កន្លែងសម្រាប់បម្រើសេវាជូនប្រជាពលរដ្ឋ។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ស្រុកមេមត់</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">38,623</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">18.73%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">162,083</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">18.63%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">4,685</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">15.51%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">15</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">20.27%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ផែនការអាទិភាពរបស់ស្រុកមេមត់ រួមមាន៖ ១) ការគាំទ្របច្ចេកទេសកសិកម្ម និងការបង្កើតទីផ្សារលក់ដូរក្នុងតំបន់។ ២) ការកែលម្អប្រព័ន្ធស្រោចស្រព និងធារាសាស្ត្រខ្នាតតូចតាមឃុំ។ ៣) ការរៀបចំបណ្តាញអគ្គិសនី និងហេដ្ឋារចនាសម្ព័ន្ធផ្លូវលំជនបទ ភ្ជាប់ទៅកាន់ចម្ការគ្រួសារ។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«ស្រុកមេមត់ជាតំបន់កសិ-ឧស្សាហកម្មដ៏មានសក្តានុពល។ ផែនការយុទ្ធសាស្ត្ររបស់យើងផ្តោតសំខាន់ទៅលើការលើកស្ទួយជីវភាពកសិករ និងការបង្កើតសហគមន៍កសិកម្មឆ្លាតវៃ។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— លោក ម៉ៅ លីម, អនុប្រធានផ្នែកផែនការស្រុកមេមត់</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    
+                        <div class="page-break" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ស្រុកពញាក្រែក</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ស្រុកពញាក្រែកមានប្រជាជនសរុប ១៦១,០៤០ នាក់ និងមានគ្រួសារមានស្ត្រីជាមេគ្រួសារចំនួន ៥,៨៤២ គ្រួសារ (ស្មើនឹង ១៩.៣៤% នៃខេត្ត) ដែលជាតួលេខខ្ពស់គួរឱ្យកត់សម្គាល់។ ស្រុកមានមណ្ឌលសុខភាពចំនួន ១១ កន្លែង ដែលកំពុងប្រតិបត្តិការយ៉ាងសកម្ម។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ស្រុកពញាក្រែក</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">39,167</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">18.99%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">161,040</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">18.51%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">5,842</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">19.34%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">11</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">14.86%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">យុទ្ធសាស្ត្រសំខាន់ៗដែលត្រូវបានដាក់ចេញ៖ ១) ពង្រឹងការអប់រំកុមារតូច និងទប់ស្កាត់ការបោះបង់ការសិក្សា។ ២) បង្កើតកម្មវិធីផ្តល់ប្រាក់កម្ចីខ្នាតតូច និងការគាំទ្រដល់អាជីវកម្មស្ត្រី។ ៣) លើកកម្ពស់អនាម័យជនបទ តាមរយៈការផ្គត់ផ្គង់ទឹកស្អាត និងបង្គន់អនាម័យតាមផ្ទះ។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«យុទ្ធសាស្ត្ររបស់យើងគឺធ្វើយ៉ាងណាពង្រឹងសេវាអប់រំ និងសុខាភិបាលឱ្យកាន់តែខិតជិតប្រជាពលរដ្ឋនៅតាមឃុំដាច់ស្រយាល។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— អ្នកស្រី ខៀវ សុម៉ាលី, សមាជិកាក្រុមប្រឹក្សាស្រុកពញាក្រែក</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    
+                        <div class="page-break" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ស្រុកក្រូចឆ្មារ</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ស្រុកក្រូចឆ្មារមានប្រជាជនសរុប ១០៥,១៤៨ នាក់ និងមានលក្ខណៈពិសេសដោយសារមានភូមិសាស្ត្រជាប់នឹងដងទន្លេមេគង្គ។ ស្រុកមានគ្រួសារសរុប ២៥,១៧០ គ្រួសារ និងមណ្ឌលសុខភាពចំនួន 12 កន្លែង ដែលជាកន្លែងផ្តល់សេវាសុខាភិបាលយ៉ាងសំខាន់។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ស្រុកក្រូចឆ្មារ</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">25,170</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">12.20%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">105,148</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">12.08%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">4,264</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">14.12%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">12</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">16.22%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ផែនការសកម្មភាពអាទិភាព៖ ១) អភិវឌ្ឍន៍វិស័យកសិកម្មទំនើបស្រោចស្រពទឹកទន្លេ។ ២) ជំរុញសកម្មភាពទេសចរណ៍សហគមន៍តាមដងទន្លេ។ ៣) ការពារទឹកជំនន់ និងសំណឹកច្រាំងទន្លេ ដោយការកសាងទំនប់ការពារនៅចំណុចប្រឈមខ្ពស់។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«ការតភ្ជាប់ស្ពាន និងផ្លូវបានផ្លាស់ប្តូរជីវភាពស្រុកក្រូចឆ្មារទាំងស្រុង។ ឥឡូវនេះយើងត្រូវបន្តពង្រឹងសេដ្ឋកិច្ចមូលដ្ឋាន តាមរយៈវិស័យទេសចរណ៍មាត់ទន្លេ និងសិប្បកម្ម។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— លោក គង់ អ៊ាន, អភិបាលរងស្រុកក្រូចឆ្មារ</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    
+                        <div class="page-break" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ស្រុកអូររាំងឪ</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ស្រុកអូររាំងឪ មានគ្រួសារសរុប ២២,៧១៦ គ្រួសារ និងមានប្រជាជនសរុប ១០៣,៦៦៣ នាក់។ ស្រុកមានមណ្ឌលសុខភាពចំនួន ៩ កន្លែង ដែលកំពុងផ្តល់សេវាថែទាំសុខភាពទូទៅ និងមាតា-ទារក។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ស្រុកអូររាំងឪ</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">22,716</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">11.01%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">103,663</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">11.91%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">3,695</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">12.23%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">9</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">12.16%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ផែនការយុទ្ធសាស្ត្ររួមមាន៖ ១) ផ្សព្វផ្សាយបច្ចេកទេសកសិកម្មឆ្លាតវៃធន់នឹងអាកាសធាតុ។ ២) ជួសជុល និងស្តារប្រព័ន្ធប្រឡាយទឹកខ្នាតតូចឱ្យបានគ្រប់ដណ្តប់គ្រប់ឃុំ។ ៣) បណ្តុះបណ្តាល និងពង្រឹងសមត្ថភាពការអនុវត្តច្បាប់ និងសន្តិសុខភូមិឃុំមានសុវត្ថិភាព។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«យើងផ្តោតលើការកសាងភាពធន់នឹងការប្រែប្រួលអាកាសធាតុ សម្រាប់ប្រជាពលរដ្ឋរបស់យើងដែលភាគច្រើនអាស្រ័យលើការធ្វើស្រែចម្ការ។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— លោក ហេង សុខា, មន្ត្រីកសិកម្មស្រុកអូររាំងឪ</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    
+                        <div class="page-break" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ស្រុកតំបែរ</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ស្រុកតំបែរមានប្រជាជនសរុប ៩២,១៦៤ នាក់ និងមានចំនួនគ្រួសារ ២១,៩៦០ គ្រួសារ។ ស្រុកនេះមានមណ្ឌលសុខភាពចំនួន ៧ កន្លែង ដែលមានតម្រូវការបន្ថែមលើការផ្គត់ផ្គង់ឱសថ និងគ្រូពេទ្យជំនាញ។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ស្រុកតំបែរ</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">21,960</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">10.65%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">92,164</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">10.59%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">2,839</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">9.40%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">7</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">9.46%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ទិសដៅការងារសំខាន់ៗ៖ ១) បន្តស្ថាបនាផ្លូវគ្រួសក្រហមតភ្ជាប់ពីតំបន់ដាច់ស្រយាលទៅកាន់ទីប្រជុំជនស្រុក។ ២) ជួយសម្រួលដល់ដំណើរការចុះបញ្ជីដីធ្លីជូនប្រជាពលរដ្ឋ។ ៣) បង្កើតកម្មវិធីលើកកម្ពស់អាហារូបត្ថម្ភសម្រាប់កុមារ និងស្រ្តីមានផ្ទៃពោះ។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«ការអភិវឌ្ឍន៍តំបន់ភ្នំ និងជនបទ ត្រូវធានាថាគ្មាននរណាម្នាក់ត្រូវបានបោះបង់ចោលឡើយ។ យើងត្រូវពង្រីកផ្លូវ និងសេវាទូរគមនាគមន៍។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— លោក ឃី សុភ័ក្រ, មេឃុំនៅក្នុងស្រុកតំបែរ</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    
+                        <div class="page-break" style="margin-top: 20px;">
+                            <div class="word-header" style="text-align: center;">
+                                <h4 class="khmer-moul" style="font-size: 13pt; margin-bottom: 3px; color: #0f766e;">ព្រះរាជាណាចក្រកម្ពុជា</h4>
+                                <p style="font-size: 11pt; font-weight: bold; margin-bottom: 5px; color: #0f766e;">ជាតិ សាសនា ព្រះមហាក្សត្រ</p>
+                                <hr style="width: 120px; border: 0.5px solid #0f766e; margin: 0 auto 15px auto;">
+                                <table style="border: none; width: 100%; margin-bottom: 20px;">
+                                    <tbody><tr>
+                                        <td style="border: none; text-align: left; font-size: 9pt; width: 50%;">រដ្ឋបាលខេត្តត្បូងឃ្មុំ<br>គណៈកម្មាធិការសម្របសម្រួលបច្ចេកទេស</td>
+                                        <td style="border: none; text-align: right; font-size: 9pt; width: 50%;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>របាយការណ៍វិភាគ និងវាយតម្លៃ ឆ្នាំ២០២៤</td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            
+                            <h3 style="font-size: 15pt; color: #0f766e; border-bottom: 1.5px solid #f59e0b; padding-bottom: 4px;">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍៖ ក្រុងសួង</h3>
+                            <p style="font-size: 9.5pt; color: #64748b; font-style: italic;">របាយការណ៍លម្អិតទិន្នន័យភូមិ និងផែនការសកម្មភាពគន្លឹះ</p>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">១. ការវិភាគលើទិន្នន័យប្រជាសាស្ត្រ និងសង្គមកិច្ច (Data Analysis)</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ក្រុងសួងជាបេះដូងសេដ្ឋកិច្ច និងពាណិជ្ជកម្មរបស់ខេត្ត ដែលមានប្រជាជនសរុប ៤០,៧១៧ នាក់ និងគ្រួសារសរុប ៩,៤៣០ គ្រួសារ។ ទោះបីជាមានចំនួនប្រជាជនតិចជាងស្រុកដទៃ ប៉ុន្តែដង់ស៊ីតេប្រជាជនមានកម្រិតខ្ពស់ និងមានមណ្ឌលសុខភាពចំនួន ៣ កន្លែង។</p>
+                            
+                            <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+                                <thead>
+                                    <tr style="background-color: #f0fdfa;">
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; color: #0f766e; font-size: 10pt;">សូចនាករភូមិសាស្ត្រ និងសង្គមកិច្ច (ឆ្នាំ ២០២៤)</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 30%;">ទិន្នន័យ ក្រុងសួង</th>
+                                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #0f766e; font-size: 10pt; width: 25%;">ប្រៀបធៀបខេត្ត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនគ្រួសារសរុបក្នុងភូមិ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">9,430</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">4.57%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">ចំនួនប្រជាជនសរុប</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">40,717</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">4.68%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">គ្រួសារមានស្រ្តីជាមេគ្រួសារ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">1,376</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">4.56%</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; font-size: 9.5pt;">មណ្ឌលសុខភាពដំណើរការ</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; font-weight: bold; font-size: 9.5pt;">3</td>
+                                        <td style="border: 1px solid #cbd5e1; padding: 8px; text-align: right; color: #16a34a; font-size: 9.5pt;">4.05%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 style="font-size: 11pt; color: #0f766e; margin-top: 15px;">២. គោលដៅ និងទិសដៅយុទ្ធសាស្ត្រអភិវឌ្ឍន៍រយៈពេលវែង</h4>
+                            <p style="text-align: justify; font-size: 10.5pt; line-height: 1.6; text-indent: 1cm;">ផែនការអភិវឌ្ឍន៍សង្កាត់ក្នុងក្រុងសួង៖ ១) ការរៀបចំបណ្តាញលូបង្ហូរទឹកកខ្វក់ និងការគ្រប់គ្រងសំរាមទីក្រុង។ ២) ការពង្រឹងសណ្តាប់ធ្នាប់សាធារណៈ សន្តិសុខ និងសោភ័ណភាពបៃតង។ ៣) ការគាំទ្រ និងសម្រួលដល់ការចុះបញ្ជីអាជីវកម្មរបស់សហគ្រាសធុនតូច និងមធ្យម។</p>
+                            
+                            <div style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px; margin: 15px 0;">
+                                <p style="font-style: italic; font-size: 10pt; color: #334155; margin-bottom: 4px; text-indent: 0;">«នគរូបនីយកម្ម និងការគ្រប់គ្រងកាកសំណល់ជាបញ្ហាប្រឈមធំបំផុតរបស់ក្រុងសួង។ ផែនការយុទ្ធសាស្ត្រថ្មីនឹងធ្វើឱ្យសួងក្លាយជាទីក្រុងបៃតង និងមានរបៀបរៀបរយ។»</p>
+                                <p style="font-weight: bold; font-size: 9pt; color: #475569; text-align: right; margin: 0; text-indent: 0;">— លោកស្រី ម៉ៅ សុភី, ប្រធានការិយាល័យរៀបចំដែនដី និងនគរូបនីយកម្មក្រុងសួង</p>
+                            </div>
+                            
+                            <div style="border-top: 0.5px solid #cbd5e1; padding-top: 10px; margin-top: 30px; font-size: 8pt; color: #94a3b8; text-align: center;">
+                                សៀវភៅផែនការយុទ្ធសាស្ត្ររួម ខេត្តត្បូងឃ្មុំ ឆ្នាំ២០២៤ - រក្សាសិទ្ធិគ្រប់យ៉ាង
+                            </div>
+                        </div>
+                    </body></html>
